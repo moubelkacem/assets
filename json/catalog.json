@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "updated": "2026-11-27",
+  "featured": [
+    {
+      "id": "desert-night",
+      "title": "Desert Night",
+      "subtitle": "Slow guitars and wide open space",
+      "url": "https://hls.somafm.com/hls/groovesalad/FLAC/program.m3u8",
+      "color": "#2E2A4F"
+    },
+    {
+      "id": "morning-paper",
+      "title": "Morning Paper",
+      "subtitle": "Quiet piano for the first coffee",
+      "url": "https://hls.somafm.com/hls/gs-surround/program.m3u8"
+    }
+  ],
+  "stations": [
+    {
+      "id": "city-jazz",
+      "name": "City Jazz",
+      "url": "https://streams.95bfm.com/stream112",
+      "genre": "Jazz",
+      "country": "MA",
+      "logo": "https://example.com/logos/city-jazz.png"
+    },
+    {
+      "id": "coastal",
+      "name": "Coastal",
+      "url": "https://radio3.radio-calico.com:8443/calico",
+      "genre": "Ambient"
+    }
+  ]
+}
