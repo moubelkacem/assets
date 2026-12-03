@@ -1,35 +1,55 @@
 {
   "format": 1,
-  "updated": "2026-11-27",
+  "updated": "2026-12-03",
   "featured": [
     {
-      "id": "desert-night",
-      "title": "Desert Night",
-      "subtitle": "Slow guitars and wide open space",
-      "url": "https://hls.somafm.com/hls/groovesalad/FLAC/program.m3u8",
+      "id": "morning-coffee",
+      "title": "Morning Coffee",
+      "subtitle": "Quiet piano and acoustic guitar to start the day",
+      "url": "https://example.com/playlists/morning-coffee.m3u",
+      "color": "#3D5A6C"
+    },
+    {
+      "id": "night-drive",
+      "title": "Night Drive",
+      "subtitle": "Synthwave for the empty highway",
+      "url": "https://example.com/playlists/night-drive.xspf",
       "color": "#2E2A4F"
     },
     {
-      "id": "morning-paper",
-      "title": "Morning Paper",
-      "subtitle": "Quiet piano for the first coffee",
-      "url": "https://hls.somafm.com/hls/gs-surround/program.m3u8"
+      "id": "focus",
+      "title": "Focus",
+      "url": "https://example.com/playlists/focus.pls"
     }
   ],
   "stations": [
     {
       "id": "city-jazz",
       "name": "City Jazz",
-      "url": "https://streams.95bfm.com/stream112",
+      "url": "https://example.com/streams/city-jazz",
       "genre": "Jazz",
       "country": "MA",
       "logo": "https://example.com/logos/city-jazz.png"
     },
     {
-      "id": "coastal",
-      "name": "Coastal",
-      "url": "https://radio3.radio-calico.com:8443/calico",
-      "genre": "Ambient"
+      "id": "coastal-lounge",
+      "name": "Coastal Lounge",
+      "url": "https://example.com/streams/coastal-lounge.m3u8",
+      "genre": "Lounge",
+      "country": "FR",
+      "logo": "https://example.com/logos/coastal-lounge.png"
+    },
+    {
+      "id": "classic-hits",
+      "name": "Classic Hits",
+      "url": "https://example.com/streams/classic-hits.pls",
+      "genre": "Pop",
+      "country": "US"
+    },
+    {
+      "id": "night-ambient",
+      "name": "Night Ambient",
+      "url": "https://example.com/streams/night-ambient"
     }
   ]
 }
