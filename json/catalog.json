@@ -3,53 +3,59 @@
   "updated": "2026-12-03",
   "featured": [
     {
-      "id": "morning-coffee",
-      "title": "Morning Coffee",
-      "subtitle": "Quiet piano and acoustic guitar to start the day",
-      "url": "https://example.com/playlists/morning-coffee.m3u",
+      "id": "iptv-music",
+      "title": "IPTV Music",
+      "subtitle": "iptv Music playlist",
+      "url": "https://iptv-org.github.io/iptv/categories/music.m3u",
       "color": "#3D5A6C"
     },
     {
-      "id": "night-drive",
-      "title": "Night Drive",
-      "subtitle": "Synthwave for the empty highway",
-      "url": "https://example.com/playlists/night-drive.xspf",
+      "id": "iptv-news",
+      "title": "IPTV News",
+      "subtitle": "iptv News playlist",
+      "url": "https://iptv-org.github.io/iptv/categories/news.m3u",
       "color": "#2E2A4F"
     },
     {
-      "id": "focus",
-      "title": "Focus",
-      "url": "https://example.com/playlists/focus.pls"
+      "id": "iptv-movies",
+      "title": "IPTV Movies",
+      "subtitle": "iptv Movies playlist",
+      "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
     }
   ],
   "stations": [
     {
-      "id": "city-jazz",
-      "name": "City Jazz",
-      "url": "https://example.com/streams/city-jazz",
+      "id": "jazz",
+      "name": "Jazz",
+      "url": "https://icecast.radiofrance.fr/fipjazz-hifi.aac",
       "genre": "Jazz",
-      "country": "MA",
-      "logo": "https://example.com/logos/city-jazz.png"
+      "country": "US",
+      "logo": "https://i.pinimg.com/736x/dd/49/3f/dd493f1194c06f4c5bc004f320fff6fb.jpg"
     },
     {
-      "id": "coastal-lounge",
-      "name": "Coastal Lounge",
-      "url": "https://example.com/streams/coastal-lounge.m3u8",
-      "genre": "Lounge",
-      "country": "FR",
-      "logo": "https://example.com/logos/coastal-lounge.png"
+      "id": "rock",
+      "name": "Rock",
+      "url": "https://icecast.radiofrance.fr/fiprock-hifi.aac",
+      "genre": "Rock",
+      "country": "UK",
+      "logo": "https://m.media-amazon.com/images/M/MV5BYzI3NWJhYzUtOTc4Zi00ZDlkLThhOTQtMzdiYTllN2RlNWM1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
-      "id": "classic-hits",
-      "name": "Classic Hits",
-      "url": "https://example.com/streams/classic-hits.pls",
-      "genre": "Pop",
+      "id": "groove",
+      "name": "Groove",
+      "url": "https://icecast.radiofrance.fr/fipgroove-hifi.aac",
+      "genre": "Groove",
       "country": "US"
+       "logo": "https://media.easy-peasy.ai/268c4b03-533f-4e81-aec1-0c22df466a90/eb3d7fef-61fe-4eb8-8e6d-bb5808ab7f37.png"
+
     },
     {
-      "id": "night-ambient",
-      "name": "Night Ambient",
-      "url": "https://example.com/streams/night-ambient"
+      "id": "world",
+      "name": "World",
+      "url": "https://icecast.radiofrance.fr/fipworld-hifi.aac"
+      "genre": "World",
+      "country": "US"
+       "logo": "https://i1.sndcdn.com/avatars-000203230780-3zud7d-t1080x1080.jpg"
     }
   ]
 }
