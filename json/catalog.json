@@ -20,7 +20,7 @@
       "id": "iptv-movies",
       "title": "IPTV Movies",
       "subtitle": "iptv Movies playlist",
-      "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
+      "url": "https://iptv-org.github.io/iptv/categories/movies.m3u"
     }
   ],
   "stations": [
@@ -37,7 +37,7 @@
       "name": "Rock",
       "url": "https://icecast.radiofrance.fr/fiprock-hifi.aac",
       "genre": "Rock",
-      "country": "UK",
+      "country": "GB",
       "logo": "https://m.media-amazon.com/images/M/MV5BYzI3NWJhYzUtOTc4Zi00ZDlkLThhOTQtMzdiYTllN2RlNWM1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
     },
     {
@@ -45,17 +45,16 @@
       "name": "Groove",
       "url": "https://icecast.radiofrance.fr/fipgroove-hifi.aac",
       "genre": "Groove",
-      "country": "US"
-       "logo": "https://media.easy-peasy.ai/268c4b03-533f-4e81-aec1-0c22df466a90/eb3d7fef-61fe-4eb8-8e6d-bb5808ab7f37.png"
-
+      "country": "US",
+      "logo": "https://media.easy-peasy.ai/268c4b03-533f-4e81-aec1-0c22df466a90/eb3d7fef-61fe-4eb8-8e6d-bb5808ab7f37.png"
     },
     {
       "id": "world",
       "name": "World",
-      "url": "https://icecast.radiofrance.fr/fipworld-hifi.aac"
+      "url": "https://icecast.radiofrance.fr/fipworld-hifi.aac",
       "genre": "World",
-      "country": "US"
-       "logo": "https://i1.sndcdn.com/avatars-000203230780-3zud7d-t1080x1080.jpg"
+      "country": "US",
+      "logo": "https://i1.sndcdn.com/avatars-000203230780-3zud7d-t1080x1080.jpg"
     }
   ]
 }
