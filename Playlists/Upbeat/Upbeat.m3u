@@ -1,9 +1,9 @@
 #EXTM3U
-#EXTINF:-1,bombinsound - Kids Music
+#EXTINF:113 tvg-logo="bombinsound-kids-music.jpg",bombinsound - Kids Music
 bombinsound-kids-music.mp3
-#EXTINF:-1,loksii - House Upbeat Lounge
+#EXTINF:72 tvg-logo="loksii-house-upbeat-lounge.jpg",loksii - House Upbeat Lounge
 loksii-house-upbeat-lounge.mp3
-#EXTINF:-1,nra - Lab Percussion Stomp And Strike
+#EXTINF:81 tvg-logo="nra-lab-percussion-stomp-and-strike.jpg",nra - Lab Percussion Stomp And Strike
 nra-lab-percussion-stomp-and-strike.mp3
-#EXTINF:-1,sounddelicious - Stomp
+#EXTINF:30 tvg-logo="sounddelicious-stomp.jpg",sounddelicious - Stomp
 sounddelicious-stomp.mp3
